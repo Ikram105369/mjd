@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Foods that Ikram love</title>
+    </head>
+    <body>
+        <p id="ikram1"></p>
+        <p id="ikram2"></p>
+        <p id="ikram3"></p>
+        <p id="ikram4"></p>
+        <p id="ikram5"></p>
+        <p id="ikram6"></p>
+   
+        <script>
+            var fruits = ["apple", "banana", "grape", "mango"];
+            var foods = ["pizza", "burger", "tacos", "shawarma"];
+
+            document.getElementById("ikram1").innerHTML = "Ikram loves " + fruits
+        fruits.pop();  
+
+            document.getElementById("ikram2").innerHTML = "Ikram loves " + fruits
+            fruits.push("kiwi");
+
+            document.getElementById("ikram3").innerHTML = "Ikram loves " + fruits
+            fruits.shift();
+
+            document.getElementById("ikram4").innerHTML = "Ikram loves " + fruits
+            fruits.unshift("grape");
+
+            var newFoods = fruits.concat(foods);
+            document.getElementById("ikram6").innerHTML = "Ikram loves " + newFoods
+           
+        </script>
+        </body>
+            
+</html>
